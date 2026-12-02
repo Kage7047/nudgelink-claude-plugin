@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nudgelink": {
+      "type": "http",
+      "url": "https://api.nudgelink.co/mcp"
+    }
+  }
+}

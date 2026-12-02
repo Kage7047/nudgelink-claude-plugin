@@ -1,0 +1,16 @@
+{
+  "name": "nudgelink",
+  "displayName": "NudgeLink",
+  "version": "1.0.0",
+  "description": "Review your LinkedIn outreach in NudgeLink: weekly results, campaign comparison, reply triage, first-message drafts and your do-not-contact list. It never sends anything.",
+  "author": { "name": "NudgeLink", "email": "hello@nudgelink.co", "url": "https://nudgelink.co" },
+  "homepage": "https://nudgelink.co/docs/connect-claude-or-chatgpt",
+  "repository": "https://github.com/Kage7047/nudgelink-claude-plugin",
+  "license": "MIT",
+  "keywords": ["linkedin", "outreach", "sales", "b2b", "prospecting", "crm"],
+  "icon": "assets/icon.png",
+  "documentationUrl": "https://nudgelink.co/docs/connect-claude-or-chatgpt",
+  "supportUrl": "https://nudgelink.co/docs",
+  "privacyPolicyUrl": "https://nudgelink.co/legal/privacy",
+  "termsOfServiceUrl": "https://nudgelink.co/legal/terms"
+}
