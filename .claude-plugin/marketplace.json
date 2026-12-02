@@ -1,0 +1,16 @@
+{
+  "name": "nudgelink",
+  "description": "The NudgeLink plugin for Claude: review LinkedIn outreach, triage replies and draft first messages from your NudgeLink account.",
+  "owner": {
+    "name": "NudgeLink",
+    "email": "hello@nudgelink.co",
+    "url": "https://nudgelink.co"
+  },
+  "plugins": [
+    {
+      "name": "nudgelink",
+      "source": "./",
+      "description": "Review your LinkedIn outreach in NudgeLink: weekly results, campaign comparison, reply triage, first-message drafts and your do-not-contact list. It never sends anything."
+    }
+  ]
+}

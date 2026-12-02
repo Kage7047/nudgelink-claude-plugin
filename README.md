@@ -18,6 +18,15 @@ The plugin declares one remote MCP server, `https://api.nudgelink.co/mcp`: Nudge
 
 The connector can read your campaigns, results, leads and the replies prospects sent you, and draft text. Its only write is adding companies to your do-not-contact list after you confirm. It cannot send, schedule, queue or approve any message, invitation or email, it does not search LinkedIn or the web for new people, and it never deletes data. You review and send everything in NudgeLink.
 
+## Install
+
+- **claude.ai and Cowork:** add NudgeLink from the plugin directory.
+- **Claude Code:**
+
+```
+/plugin install nudgelink --marketplace Kage7047/nudgelink-claude-plugin
+```
+
 ## Requirements
 
 - A NudgeLink account (https://nudgelink.co). The connection is included on every plan.
