@@ -8,7 +8,7 @@
   "repository": "https://github.com/Kage7047/nudgelink-claude-plugin",
   "license": "MIT",
   "keywords": ["linkedin", "outreach", "sales", "b2b", "prospecting", "crm"],
-  "icon": "assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://nudgelink.co/docs/connect-claude-or-chatgpt",
   "supportUrl": "https://nudgelink.co/docs",
   "privacyPolicyUrl": "https://nudgelink.co/legal/privacy",
